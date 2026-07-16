@@ -14,8 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "tiendaonline - Sitio público",
-  description: "
-",
+  description: "Sitio público generado por SOTEK Platform.",
   icons: {
     icon: "/logo2.ico",
   },
